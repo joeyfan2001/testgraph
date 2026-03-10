@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+llama-index
+llama-index-llms-dashscope
+llama-index-embeddings-dashscope
